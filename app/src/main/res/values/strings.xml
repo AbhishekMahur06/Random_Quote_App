@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ - MIT License
+ -
+ - Copyright (c) 2021 Gourav Khunger
+ -
+ - Permission is hereby granted, free of charge, to any person obtaining a copy
+ - of this software and associated documentation files (the "Software"), to deal
+ - in the Software without restriction, including without limitation the rights
+ - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ - copies of the Software, and to permit persons to whom the Software is
+ - furnished to do so, subject to the following conditions:
+ -
+ - The above copyright notice and this permission notice shall be included in all
+ - copies or substantial portions of the Software.
+ -
+ - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ - SOFTWARE.
+ -->
+
+<resources>
+    <string name="app_name">QuotesApp</string>
+    <string name="myBookMarks">My Bookmarks</string>
+
+    <string name="quote">\"%1$s\"</string>
+    <string name="author">- %1$s</string>
+
+    <string name="info">
+        Swipe left on the card to load next Quote.
+        Inspirational quotes provided by: ZenQuotes API.
+    </string>
+    <string name="release">
+        Release to load the next Quote!
+    </string>
+
+    <string name="noBookmarks">No Bookmarked Quote to show!</string>
+
+    <string name="bookmarks">Go to your Bookmarked Quotes.</string>
+    <string name="back">Go back to Quotes page.</string>
+
+    <string name="toogleBookMark">Bookmark</string>
+    <string name="share_description">Share Quote as an image</string>
+    <string name="save_quote">Save quote</string>
+
+    <string name="download">Download</string>
+    <string name="update_text">v%s of QuotesApp is available!</string>
+    <string name="download_url">https://l.gourav.sh/quotesapp</string>
+
+    <string name="daily_notif_id">daily_wisdom</string>
+    <string name="daily_notif_name">Daily wisdom</string>
+    <string name="daily_notif_desc">
+        Get your daily dose of wisdom through quote of the day notifications!
+    </string>
+
+    <string name="notif_title">Your daily dose of wisdom is here!</string>
+
+    <string name="manage">Manage</string>
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="notif_desc">
+        Notification permissions are required to send quote of the day.
+    </string>
+
+    <string name="check_updates">Check for updates</string>
+    <string name="check_updates_desc">
+        Auto-check for updates from GitHub releases.
+        If available, you will be presented a link to download the latest APK directly.
+        Note: If your installation source is different, please update from there,
+        as e.g. additional security measures implemented there would be bypassed.
+    </string>
+</resources>
